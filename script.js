@@ -1,24 +1,37 @@
+const searchbar = document.getElementById("search");
+const BADGES_STATIC = {
+    Plante: "#59f263",
+    Feu: "#f7ad62",
+    Poison: "#e484ff",
+    Vol: "#7cffde",
+    Eau: "#7a9dff",
+    Insecte: "#ff6b97"
+};
 let pokemons;
 
 function createPokemonCard(pokemon) {
-    const article = document.createElement("article");
-    const image = document.createElement("img");
-    const title = document.createElement("h2");
-    const types = document.createElement("ul");
+    const pokeArticle = document.createElement("article");
+    const pokeImage = document.createElement("img");
+    const pokeName = document.createElement("h2");
+    const pokeTypes = document.createElement("ul");
 
-    article.className = "poke-card";
-    image.src = pokemon.image;
-    image.alt = pokemon.name;
-    title.textContent = pokemon.name;
+    pokeArticle.className = "poke-card";
+    pokeImage.src = pokemon.image;
+    pokeImage.alt = pokemon.name;
+    pokeName.textContent = pokemon.name;
+    pokeTypes.classList.add("poke-types");
 
     pokemon.types.forEach((type) => {
         const item = document.createElement("li");
         item.textContent = type;
-        types.append(item);
+        item.classList.add("poke-badge");
+        if (BADGES_STATIC[type])
+            item.style.background = BADGES_STATIC[type];
+        pokeTypes.append(item);
     });
 
-    article.append(image, title, types);
-    return article;
+    pokeArticle.append(pokeImage, pokeName, pokeTypes);
+    return pokeArticle;
 }
 
 function renderPokemons(list) {
@@ -26,7 +39,7 @@ function renderPokemons(list) {
     const pokemonCount = document.querySelector("#poke-count");
 
     pokemonList.innerHTML = "";
-    pokemonCount.textContent = `${list.length} pokémons`;
+    pokemonCount.textContent = `${list.length} ${list.length <= 1 ? "pokémon trouvé" : "pokémons trouvés"}`;
 
     list.forEach(pokemon => {
         const card = createPokemonCard(pokemon);
@@ -45,3 +58,13 @@ fetch("data/pokemons.json")
     .catch((error) => {
         throw new Error(error);
     });
+
+searchbar.addEventListener("input", (e) => {
+    e.preventDefault();
+    if (searchbar.value === "") {
+        renderPokemons(pokemons);
+        return;
+    }
+    const searchedPokemons = pokemons.filter(pokemon => pokemon.name.toLowerCase().includes(searchbar.value.toLowerCase()));
+    renderPokemons(searchedPokemons);
+});

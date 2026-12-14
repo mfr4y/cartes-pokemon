@@ -92,5 +92,102 @@
       "Insecte"
     ],
     "hp": 45
+  },
+  {
+    "id": 11,
+    "name": "Chrysacier",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/11/regular.png",
+    "types": [
+      "Insecte"
+    ],
+    "hp": 50
+  },
+  {
+    "id": 12,
+    "name": "Papilusion",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/12/regular.png",
+    "types": [
+      "Insecte",
+      "Vol"
+    ],
+    "hp": 60
+  },
+  {
+    "id": 13,
+    "name": "Aspicot",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/13/regular.png",
+    "types": [
+      "Insecte",
+      "Poison"
+    ],
+    "hp": 40
+  },
+  {
+    "id": 14,
+    "name": "Coconfort",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/14/regular.png",
+    "types": [
+      "Insecte",
+      "Poison"
+    ],
+    "hp": 45
+  },
+  {
+    "id": 15,
+    "name": "Dardargnan",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/15/regular.png",
+    "types": [
+      "Insecte",
+      "Poison"
+    ],
+    "hp": 65
+  },
+  {
+    "id": 16,
+    "name": "Roucool",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/16/regular.png",
+    "types": [
+      "Normal",
+      "Vol"
+    ],
+    "hp": 40
+  },
+  {
+    "id": 17,
+    "name": "Roucoups",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/17/regular.png",
+    "types": [
+      "Normal",
+      "Vol"
+    ],
+    "hp": 63
+  },
+  {
+    "id": 18,
+    "name": "Roucarnage",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/18/regular.png",
+    "types": [
+      "Normal",
+      "Vol"
+    ],
+    "hp": 83
+  },
+  {
+    "id": 19,
+    "name": "Rattata",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/19/regular.png",
+    "types": [
+      "Normal"
+    ],
+    "hp": 30
+  },
+  {
+    "id": 20,
+    "name": "Rattatac",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/20/regular.png",
+    "types": [
+      "Normal"
+    ],
+    "hp": 55
   }
 ]

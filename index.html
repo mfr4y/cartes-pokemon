@@ -6,11 +6,17 @@
     <link href="style.css" rel="stylesheet">
 </head>
 <body>
-    <h1>Ma bibliothèque de Pokemons</h1>
-    <p id="poke-count"></p>
-    <p id="favorite-count">0 favori</p>
-    <input id="search" placeholder="Rechercher un pokemon" type="text">
+    <div class="header">
+        <h1>Ma bibliothèque de Pokemons</h1>
+        <div class="header-description">
+            <p id="poke-count"></p>
+            <p id="favorite-count">0 favori</p>
+        </div>
+        <input id="search" class="searchbar" placeholder="Rechercher un pokemon" type="input">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
     <div class="poke-list"></div>
     <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/0a6ff1a3bd.js" crossorigin="anonymous"></script>
 </body>
 </html>

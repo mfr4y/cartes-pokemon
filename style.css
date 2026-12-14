@@ -3,10 +3,22 @@ body {
     padding: 20px;
 }
 
+.header {
+    text-align: center;
+}
+
+.header-description {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 10px;
+}
+
 .poke-list {
     display: flex;
     flex-wrap: wrap;
     gap: 16px;
+    margin: 40px;
 }
 
 .poke-card {
@@ -16,10 +28,39 @@ body {
     border-radius: 8px;
 }
 
+.poke-card:hover {
+    background-color: #ddd;
+    cursor: pointer;
+}
+
 .poke-card img {
     width: 100%;
 }
 
 .poke-card.favorite {
     border-color: crimson;
+}
+
+.poke-types {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    list-style: none;
+}
+
+.searchbar {
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    width: 30%;
+}
+
+.poke-badge {
+    display: flex;
+    background: lightgrey;
+    padding: 8px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
 }
