@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "name": "Bulbizarre",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/1/regular.png",
+    "types": [
+      "Plante",
+      "Poison"
+    ],
+    "hp": 45
+  },
+  {
+    "id": 2,
+    "name": "Herbizarre",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/2/regular.png",
+    "types": [
+      "Plante",
+      "Poison"
+    ],
+    "hp": 60
+  },
+  {
+    "id": 3,
+    "name": "Florizarre",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/3/regular.png",
+    "types": [
+      "Plante",
+      "Poison"
+    ],
+    "hp": 80
+  },
+  {
+    "id": 4,
+    "name": "Salamèche",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/4/regular.png",
+    "types": [
+      "Feu"
+    ],
+    "hp": 39
+  },
+  {
+    "id": 5,
+    "name": "Reptincel",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/5/regular.png",
+    "types": [
+      "Feu"
+    ],
+    "hp": 58
+  },
+  {
+    "id": 6,
+    "name": "Dracaufeu",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/6/regular.png",
+    "types": [
+      "Feu",
+      "Vol"
+    ],
+    "hp": 78
+  },
+  {
+    "id": 7,
+    "name": "Carapuce",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/7/regular.png",
+    "types": [
+      "Eau"
+    ],
+    "hp": 44
+  },
+  {
+    "id": 8,
+    "name": "Carabaffe",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/8/regular.png",
+    "types": [
+      "Eau"
+    ],
+    "hp": 59
+  },
+  {
+    "id": 9,
+    "name": "Tortank",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/9/regular.png",
+    "types": [
+      "Eau"
+    ],
+    "hp": 79
+  },
+  {
+    "id": 10,
+    "name": "Chenipan",
+    "image": "https://raw.githubusercontent.com/Yarkis01/TyraDex/images/sprites/10/regular.png",
+    "types": [
+      "Insecte"
+    ],
+    "hp": 45
+  }
+]

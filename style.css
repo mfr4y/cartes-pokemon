@@ -1,0 +1,25 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+.poke-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.poke-card {
+    width: 180px;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+}
+
+.poke-card img {
+    width: 100%;
+}
+
+.poke-card.favorite {
+    border-color: crimson;
+}
